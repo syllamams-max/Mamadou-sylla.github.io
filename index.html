@@ -1,1 +1,279 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mamadou Sylla | Portfolio</title>
+  <meta name="description" content="Portfolio de Mamadou Sylla : programmation Python, analyse et visualisation de données.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #17243b;
+      line-height: 1.7;
+    }
+
+    header {
+      max-width: 1100px;
+      margin: auto;
+      padding: 25px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: #173b70;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #43516a;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #2463eb;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 45px 30px;
+    }
+
+    .hero {
+      padding: 85px 0 100px;
+      max-width: 750px;
+    }
+
+    .eyebrow {
+      color: #2463eb;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      color: #64748b;
+      font-size: 18px;
+      max-width: 620px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 23px;
+      border-radius: 8px;
+      background: #2463eb;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .section-intro {
+      color: #64748b;
+      margin-bottom: 30px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .project {
+      background: white;
+      padding: 27px;
+      border: 1px solid #e6eaf0;
+      border-radius: 14px;
+    }
+
+    .project h3 {
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 20px;
+      color: #2463eb;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    #about, #contact {
+      border-top: 1px solid #e3e8ef;
+    }
+
+    #about p, #contact p {
+      color: #64748b;
+      max-width: 700px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #8490a2;
+      font-size: 13px;
+      border-top: 1px solid #e3e8ef;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Mamadou Sylla.</div>
+
+    <nav>
+      <a href="#home">Accueil</a>
+      <a href="#projects">Projets</a>
+      <a href="#about">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="eyebrow">Bienvenue sur mon portfolio</div>
+
+      <h1>Bonjour, je suis Mamadou.</h1>
+
+      <p>
+        Passionné par la programmation, l'analyse de données
+        et les nouvelles technologies, je développe mes compétences
+        à travers des projets concrets et des expériences pratiques.
+      </p>
+
+      <a href="#projects" class="button">Découvrir mes projets →</a>
+    </div>
+
+    <section id="projects">
+      <h2>Mes projets</h2>
+
+      <p class="section-intro">
+        Découvrez une sélection de mes réalisations.
+      </p>
+
+      <div class="projects">
+
+        <article class="project">
+          <h3>Analyse de données</h3>
+          <p>
+            Exploration, nettoyage et analyse de données
+            avec Python et Pandas.
+          </p>
+          <span class="tag">Python · Pandas</span>
+        </article>
+
+        <article class="project">
+          <h3>Visualisation de données</h3>
+          <p>
+            Création de graphiques pour comprendre
+            et présenter des informations.
+          </p>
+          <span class="tag">Matplotlib · Seaborn</span>
+        </article>
+
+        <article class="project">
+          <h3>Programmation Python</h3>
+          <p>
+            Développement de projets pratiques
+            pour résoudre différentes problématiques.
+          </p>
+          <span class="tag">Python · Jupyter</span>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>À propos de moi</h2>
+      <p>
+        Je suis un profil débutant / intermédiaire qui développe
+        progressivement ses compétences en programmation,
+        traitement de données et technologies numériques.
+        Ce portfolio présente mon évolution et mes réalisations.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Me contacter</h2>
+      <p>
+        Vous souhaitez échanger avec moi à propos d'un projet
+        ou d'une opportunité professionnelle ?
+        N'hésitez pas à me contacter.
+      </p>
+      <a class="button"
+         href="https://github.com/Mamadou-sylla">
+        Mon GitHub →
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Mamadou Sylla · Portfolio personnel
+  </footer>
+
+</body>
+</html>
+
